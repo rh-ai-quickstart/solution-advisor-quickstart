@@ -7,6 +7,12 @@ the advisor runs locally with your chosen model endpoint.
 Retail is the guided example—not the product identity. The included catalog also
 provides manufacturing, financial services, healthcare and telecommunications examples.
 
+## Watch the quickstart
+
+[![Watch the Red Hat × Intel Solution Architect Advisor video](docs/media/solution-advisor-quickstart-poster.png)](docs/media/solution-advisor-quickstart.mp4)
+
+[Watch the video (MP4)](docs/media/solution-advisor-quickstart.mp4) · [English captions (WebVTT)](docs/media/solution-advisor-quickstart.vtt)
+
 ## Contents
 
 - [Who this is for](#who-this-is-for)
