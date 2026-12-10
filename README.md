@@ -9,9 +9,9 @@ provides manufacturing, financial services, healthcare and telecommunications ex
 
 ## Watch the quickstart
 
-[![Watch the Red Hat × Intel Solution Architect Advisor video](docs/media/solution-advisor-quickstart-poster.png)](docs/media/solution-advisor-quickstart.mp4)
+https://github.com/user-attachments/assets/087cca4b-25a7-4e9d-9e61-bfb6efe0c886
 
-[Watch the video (MP4)](docs/media/solution-advisor-quickstart.mp4) · [English captions (WebVTT)](docs/media/solution-advisor-quickstart.vtt)
+[Download the video (MP4)](docs/media/solution-advisor-quickstart.mp4) · [English captions (WebVTT)](docs/media/solution-advisor-quickstart.vtt)
 
 ## Contents
 
