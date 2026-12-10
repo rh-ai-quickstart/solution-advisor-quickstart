@@ -74,6 +74,14 @@ Choose and start your own local model server; this QuickStart does not install o
 download models. Model hardware requirements belong to that server, not the app.
 No OpenShift, Podman, registry account, Helm or GPU is required for the local app.
 
+**Validated on Intel hardware (Dec 2026, Intel Folsom lab):** all three
+service images (agent, tools, UI) built from a fresh clone of this repo on
+`linux/amd64` (Intel Xeon). The local advisory workflow ran end to end
+against an OpenAI-compatible model endpoint, producing a structured
+discovery brief with Intel Xeon 6 and Red Hat OpenShift AI in the hardware
+and platform catalog. Tested with Python 3.12 and Ollama as the model
+backend.
+
 ```bash
 git clone https://github.com/rh-ai-quickstart/solution-advisor-quickstart.git
 cd solution-advisor-quickstart
@@ -336,3 +344,11 @@ See the [documentation map](docs/README.md) for current guides versus optional a
 ## License
 
 Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
+## Tags
+
+- **Industry:** Retail
+- **Product:** Red Hat OpenShift AI
+- **Use case:** Productivity
+- **Partner:** Intel
+- **Contributor org:** Red Hat
