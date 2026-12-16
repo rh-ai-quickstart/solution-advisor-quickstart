@@ -9,7 +9,7 @@ provides manufacturing, financial services, healthcare and telecommunications ex
 
 ## Watch the quickstart
 
-https://github.com/user-attachments/assets/087cca4b-25a7-4e9d-9e61-bfb6efe0c886
+[![Watch the Solution Architect Advisor walkthrough](docs/media/solution-advisor-quickstart-poster.png)](docs/media/solution-advisor-quickstart.mp4)
 
 [Download the video (MP4)](docs/media/solution-advisor-quickstart.mp4) · [English captions (WebVTT)](docs/media/solution-advisor-quickstart.vtt)
 
@@ -347,6 +347,8 @@ Apache-2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
 
 ## Tags
 
+- **Title:** Red Hat x Intel Solution Architect Advisor
+- **Description:** Turn customer requirements into an evidence-backed discovery brief for Red Hat and Intel solutions. Built for solution architects, specialists and technical sellers; the advisor runs locally with your chosen model endpoint.
 - **Industry:** Retail
 - **Product:** Red Hat OpenShift AI
 - **Use case:** Productivity

@@ -15,4 +15,5 @@ jobs:
         with:
           version: v3.16.4
       - run: make test PYTHON=python
+      - run: make test-publication PYTHON=python
       - run: make chart-check
