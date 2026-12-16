@@ -35,8 +35,8 @@ The README now follows that order and keeps the technical diagram and setup afte
 | Upstream expectation | Current evidence / disposition |
 |---|---|
 | Business use case first; real industry example | Retail planning scenario leads the README and journey. Maintainer decides whether its scope is sufficiently concrete for the catalog. |
-| Action-led title under 64 characters; description under 160 | README title and immediate description checked during this documentation pass |
-| README sections, architecture in docs/images, deploy/delete | Present; relative links and anchors checked |
+| Action-led title under 64 characters; description under 160 | **Half met, and recorded as such.** The title is 42 characters but is the product name, not an action phrase; the opening paragraph runs to 392 characters against a 160-character limit. `tests/publication/` does not enforce either rule here, and both are listed as deliberate deviations in `CONTRIBUTING.md`. An earlier version of this row said both were checked and passed, which was not true. |
+| README sections, architecture in docs/images, deploy/delete | Sections, deploy and delete are present and their relative links and anchors resolve. The architecture diagram exists at `docs/images/architecture.svg` but no page embeds it — the README shows the walkthrough poster only, so a reader never sees the diagram. Not corrected here: whether to embed it, and where, is a README content decision. |
 | Runs on OpenShift or RHEL | OpenShift 4.18.16 application evidence; RHEL standalone deployment not qualified |
 | Supported Red Hat AI component or roadmap item | **Open:** record the actual serving stack/version or an accepted roadmap basis; an OpenAI-compatible endpoint alone does not prove this |
 | Open-weight model by default; user choice | Documented Qwen CPU example and earlier Granite endpoint; provider-specific names, context and token settings require validation |

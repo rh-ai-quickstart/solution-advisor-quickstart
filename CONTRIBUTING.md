@@ -11,8 +11,14 @@ Run the local validation:
 
 ```bash
 make test
+make test-publication
 make chart-check
 ```
+
+`make test-publication` is the README gate: it checks the required sections,
+the Tags block, and that `docs/media/` holds the walkthrough video, its captions
+and its poster and that the README still links all three. It needs `pytest`; the
+offline suite does not. Both run in CI.
 
 ## What lives where
 
@@ -35,6 +41,20 @@ make chart-check
 
 The prompt is in `chart/values.yaml` under `prompt:`. Keep it grounded:
 the agent must cite catalog record IDs and state unknowns explicitly.
+
+## Deliberate deviations from the factory quickstart shape
+
+`tests/publication/` enforces the shared README rules where this repository can
+meet them. Where it cannot, the rule is recorded here with its reason instead of
+being skipped, so that a later reader can tell a decision from an oversight.
+Neither entry below is decided: both change the product presentation rather than
+the README, so they are the maintainer's call, and the gate stays silent on them
+until that call is made.
+
+| Deviation | Reason | Status |
+|---|---|---|
+| The H1 does not open with an action verb — it is the product name, `Red Hat x Intel Solution Architect Advisor` (42 characters, within the 64-character limit) | The catalog entry and the learner guide both refer to this quickstart by its product name. Rewriting the heading to lead with a verb renames the product to satisfy a formatting rule. | Outstanding — maintainer decision |
+| The opening paragraph is 392 characters, against a 160-character short-description limit | That paragraph carries the audience statement (*solution architects, specialists and technical sellers*) and the local-only constraint, both of which the learner guide depends on. Cutting it to 160 characters moves that content somewhere else rather than removing it. | Outstanding — maintainer decision |
 
 ## Reporting issues
 
