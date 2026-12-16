@@ -56,6 +56,14 @@ until that call is made.
 | The H1 does not open with an action verb — it is the product name, `Red Hat x Intel Solution Architect Advisor` (42 characters, within the 64-character limit) | The catalog entry and the learner guide both refer to this quickstart by its product name. Rewriting the heading to lead with a verb renames the product to satisfy a formatting rule. | Outstanding — maintainer decision |
 | The opening paragraph is 392 characters, against a 160-character short-description limit | That paragraph carries the audience statement (*solution architects, specialists and technical sellers*) and the local-only constraint, both of which the learner guide depends on. Cutting it to 160 characters moves that content somewhere else rather than removing it. | Outstanding — maintainer decision |
 
+The table is not yet the whole picture, and it is worth saying so rather than
+letting two rows imply conformance. The factory shape around the tests is also
+absent here: the suite is one flat directory under
+`services/solution-agent/tests` rather than `test-contracts` / `test-unit` /
+`test-integration` / `test-benchmarks`, there is no `test-all` target, no
+`audit-claims` gate and no `lint` target. None of those has been adjudicated
+yet, so none of them is listed above with a status — they are open, not decided.
+
 ## Reporting issues
 
 Include the model name, the query, and the `inference_log` section
