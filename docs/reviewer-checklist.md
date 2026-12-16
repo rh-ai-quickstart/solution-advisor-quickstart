@@ -1,6 +1,6 @@
 # Red Hat x Intel Solution Architect Advisor — handoff
 
-Repository: [rh-ai-quickstart/solution-advisor-quickstart](https://github.com/rh-ai-quickstart/solution-advisor-quickstart), development branch `codex/initial-quickstart`. [Contribution issue #85](https://github.com/rh-ai-quickstart/ai-quickstart-contrib/issues/85) is a submission, not confirmation of upstream acceptance.
+Repository: [rh-ai-quickstart/solution-advisor-quickstart](https://github.com/rh-ai-quickstart/solution-advisor-quickstart), default branch `main`. [Contribution issue #85](https://github.com/rh-ai-quickstart/ai-quickstart-contrib/issues/85) is a submission, not confirmation of upstream acceptance.
 
 ## What we are handing over
 
